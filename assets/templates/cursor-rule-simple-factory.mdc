@@ -1,0 +1,17 @@
+---
+description: >-
+  Harness hook (Cursor): enforce simple-factory for bug/feature ship work. Source of truth
+  is AGENTS.md — this rule only reinforces it for Cursor.
+alwaysApply: true
+---
+
+# Simple Factory (Cursor hook)
+
+**Source of truth:** `AGENTS.md` (simple-factory block). Same rules apply in Claude Code and
+other agents that read `AGENTS.md`.
+
+Before writing or editing product code for a bug or feature: follow the simple-factory
+orchestrator skill and CLI gates. Do not freestyle unless the user opts out this turn.
+
+If `lanes.learn = false`, answer explain / explore / “what if” questions **directly** — do not
+start the pipeline for learning. See `work-kinds.md`.

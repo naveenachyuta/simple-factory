@@ -1,0 +1,65 @@
+# simple-factory repo config (written by `simple-factory load`)
+
+check_command = "make check"
+
+[lanes]
+# Verification product (simple-factory-verify). Set false to disable the whole product.
+verify = true
+# Explicit context.md recon before plan. Off by default — plan does its own recon.
+# When true: write context.md, then plan must read it and ground Steps in that surface.
+context = false
+# Learn track (Type=learn / explore / Q&A). Off = ignored completely; answer those in chat
+# without starting the pipeline. See references/work-kinds.md.
+learn = false
+# Skip human Approve/Revise/Stop; agent self-approves with --agent-judgment. Or: start --autonomous
+autonomous = false
+# Ship implement/verify/PR in a dedicated git worktree (default on). Off = stay in the starting checkout.
+worktree = true
+
+# What must be proven is set by lanes.verify alone. This only chooses whether the verify skill
+# records the before/after runs: asciinema (CLI) or Playwright (UI), shown in the PR.
+[verify]
+record = true
+
+# Pipeline lane skills (roles are fixed; skill names are yours).
+# This is the only plug-in path — point any lane at your skill folder name.
+# Example: review = "my-code-reviewer". Custom skills must still write the
+# same artifacts and drive the same CLI gates. See references/pipeline-skills.md.
+[skills]
+orchestrator = "simple-factory"
+intake = "simple-factory-intake"
+# Type=learn track (explore / Q&A / onboard)
+learn = "learn-new-repository"
+context = "simple-factory-context"
+plan = "simple-factory-plan"
+implement = "simple-factory-implement"
+verify = "simple-factory-verify"
+review = "simple-factory-review"
+pr = "simple-factory-pr"
+
+# Engineering standards skills (roles are fixed; names are yours).
+# Defaults ship with the pipeline. Point each key at any skill folder name under
+# .agents/skills (generic installation), .cursor/skills or .claude/skills.
+# See references/standards.md.
+[standards]
+principles = "software-principles"
+testing = "software-testing"
+quality_gates = "quality-gates"
+onboarding = "learn-new-repository"
+
+# `simple-factory watch` / `run`: take GitHub issues labelled `label` and run each one without
+# anyone approving, using a headless coding agent. See README "Running it unattended".
+[watch]
+label = "agent"
+interval = "5m"
+agent = "claude"            # claude | cursor | custom
+# agent_bin = "/path/to/agent"   # required for custom; optional override for presets
+# agent_args = ["-p", "{prompt}"]       # replaces the preset's flags; {prompt} = the prompt (else stdin)
+# claude runs with --permission-mode dontAsk: a tool not listed here is refused, never asked about,
+# and each refusal is logged and listed in the issue comment.
+allowed_tools = ["Bash", "Read", "Edit", "Write", "Glob", "Grep"]
+budget_usd = 5              # spending cap per attempt (claude only)
+timeout = "2h"              # per attempt
+attempts = 2                # tries per issue before giving up
+issue_limit = 50            # most labelled open issues fetched per look; finished-but-still-labelled ones count too
+# add_dirs = ["/srv/work"]  # extra folders the agent may touch; default is the parent of the checkout (for sibling worktrees) — keep unattended checkouts in a dedicated directory or set this explicitly

@@ -1,0 +1,12 @@
+package greet_test
+
+import (
+	"fixture"
+	"testing"
+)
+
+func TestAcceptance(t *testing.T) {
+	if got := greet.Greet("Lin"); got != "hello Lin" {
+		t.Fatalf("Greet(Lin) = %q, want hello Lin", got)
+	}
+}

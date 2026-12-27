@@ -1,0 +1,16 @@
+bin/
+eval/results/
+# Keep earlier installations' local runs out of Git.
+.coding-pipeline/
+.simple-factory/conversations/
+.simple-factory/references/
+.simple-factory/conversations
+.simple-factory/references
+.simple-factory/watch-state.json
+.simple-factory/watch-state.json.tmp
+.simple-factory/watch-state.json.*.tmp
+.simple-factory/watch.lock
+.simple-factory/watch-paused
+!.simple-factory/config.toml
+!.simple-factory/loaded.json
+*.exe

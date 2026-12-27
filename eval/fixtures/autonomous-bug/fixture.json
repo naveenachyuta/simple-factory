@@ -1,0 +1,8 @@
+{
+  "name": "autonomous-bug",
+  "description": "Autonomous bug run using --agent-judgment at every gate; proves guardrails refuse --fast and --waive-verify.",
+  "check_command": "go test ./...",
+  "verify_required": true,
+  "worktree": true,
+  "scenario": "autonomous"
+}

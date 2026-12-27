@@ -1,0 +1,9 @@
+package calc
+
+import "testing"
+
+func TestAdd(t *testing.T) {
+	if Add(3, 1) != 4 {
+		t.Fatal("placeholder — fixture expects pipeline to change Add to subtract and update this test")
+	}
+}

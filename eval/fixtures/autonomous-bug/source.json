@@ -1,0 +1,3 @@
+{
+  "text": "Bug: calc.Add returns a+b but should return a-b. Add a regression test."
+}

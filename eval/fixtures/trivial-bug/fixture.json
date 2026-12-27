@@ -1,0 +1,8 @@
+{
+  "name": "trivial-bug",
+  "description": "Add incorrectly adds; should subtract. Scripted agent implements the fix (no verify lane).",
+  "check_command": "go test ./...",
+  "scenario": "happy",
+  "verify_required": false,
+  "worktree": false
+}

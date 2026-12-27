@@ -1,0 +1,9 @@
+package greet
+
+import "testing"
+
+func TestGreet(t *testing.T) {
+	if Greet("Ada") != "hi Ada" {
+		t.Fatal("placeholder — fixture expects hello prefix after the feature")
+	}
+}

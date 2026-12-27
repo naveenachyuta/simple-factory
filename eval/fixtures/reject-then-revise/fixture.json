@@ -1,0 +1,8 @@
+{
+  "name": "reject-then-revise",
+  "description": "Reject the plan gate, then recover with a fresh run that completes.",
+  "check_command": "go test ./...",
+  "scenario": "reject_revise",
+  "verify_required": false,
+  "worktree": false
+}

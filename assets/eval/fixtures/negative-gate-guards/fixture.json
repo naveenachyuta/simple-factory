@@ -1,0 +1,5 @@
+{
+  "name": "negative-gate-guards",
+  "description": "Negative gate fixture: proves submit code refuses missing standards-check, missing verify, failing repro-after, and stale gates, and scorers reject malformed plan/review.",
+  "scenario": "negative_gates"
+}

@@ -1,0 +1,12 @@
+# simple-factory generated directories, worktree symlinks and local watch state
+.simple-factory/conversations/
+.simple-factory/references/
+.simple-factory/conversations
+.simple-factory/references
+.simple-factory/watch-state.json
+.simple-factory/watch-state.json.tmp
+.simple-factory/watch-state.json.*.tmp
+.simple-factory/watch.lock
+.simple-factory/watch-paused
+!.simple-factory/config.toml
+!.simple-factory/loaded.json

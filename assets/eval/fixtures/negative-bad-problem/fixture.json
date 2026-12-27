@@ -1,0 +1,6 @@
+{
+  "name": "negative-bad-problem",
+  "description": "Intentionally malformed problem.md must fail structure and keyword checks.",
+  "scenario": "negative_problem",
+  "expect_fail_checks": ["problem_quality", "problem_structure"]
+}

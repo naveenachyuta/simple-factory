@@ -1,0 +1,8 @@
+{
+  "name": "fast-lane",
+  "description": "Simple bug taking the human fast lane: skips plan, repro/demo, and review; still enforces gates, acceptance, standards-check, and worktree.",
+  "check_command": "go test ./...",
+  "verify_required": true,
+  "worktree": true,
+  "scenario": "fast_lane"
+}

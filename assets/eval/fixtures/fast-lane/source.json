@@ -1,0 +1,3 @@
+{
+  "text": "Simple bug: calc.Add returns a+b instead of a-b. Fix it and update the test."
+}

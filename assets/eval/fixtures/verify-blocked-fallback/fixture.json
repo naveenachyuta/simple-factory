@@ -1,0 +1,8 @@
+{
+  "name": "verify-blocked-fallback",
+  "description": "Bug whose local run is blocked: verifies result: blocked + verify-fallback.md (unit/integration/smoke) passes the code gate and writes the fallback disclosure.",
+  "check_command": "go test ./...",
+  "verify_required": true,
+  "worktree": true,
+  "scenario": "happy"
+}

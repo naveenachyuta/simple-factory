@@ -1,0 +1,8 @@
+{
+  "name": "verify-bug",
+  "description": "Same Add bug as trivial-bug, but VerifyRequired + worktree and full verify artifacts.",
+  "check_command": "go test ./...",
+  "scenario": "happy",
+  "verify_required": true,
+  "worktree": true
+}

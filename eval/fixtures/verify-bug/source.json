@@ -1,0 +1,6 @@
+{
+  "kind": "raw",
+  "payload": {
+    "text": "Bug: Add returns a+b but should return a-b for historical reasons in calc.Add. Add a regression test."
+  }
+}

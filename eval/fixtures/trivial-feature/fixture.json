@@ -1,0 +1,8 @@
+{
+  "name": "trivial-feature",
+  "description": "Change Greet prefix from hi to hello; feature track with demo verify + worktree.",
+  "check_command": "go test ./...",
+  "scenario": "happy",
+  "verify_required": true,
+  "worktree": true
+}
